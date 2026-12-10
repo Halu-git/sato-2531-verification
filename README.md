@@ -13,6 +13,7 @@ Zenn記事「『2531年、全員佐藤』は再現できた。ただし伸び率
 - `notebook-sensitivity-grid.py`：Fabric Notebook 用の感度グリッド計算コード（132行生成）
 - `notebook-verification-suite.py`：検算テストスイート（主要8件）。FAIL時は結果保存後に例外で終了し、Pipelineを止める
 - `dax-measures.md`：セマンティックモデルの主要DAXメジャー定義
+- `data-source-ledger.csv`: 全データの出所・取得日・対象範囲・単位・出所区分・ライセンスの一覧。公開しない引用値も非公開の理由つきで記載。
 
 ## 含まれないもの
 - 名字の人数・占有率（名字由来net の民間推計の引用値）は再配布しないため含めていません。記事内では出典明記の引用に留めています。
