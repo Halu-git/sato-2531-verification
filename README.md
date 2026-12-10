@@ -10,7 +10,8 @@ Zenn記事「『2531年、全員佐藤』は再現できた。ただし伸び率
   - `ipss_projection_annual.csv`：国立社会保障・人口問題研究所 将来推計人口（中位推計）の年次系列
   - `prefecture_population_change_2024.csv`：都道府県別人口の増減
   - `surname_choice.csv`：婚姻時の妻の氏選択率の推移（人口動態統計に基づく集計）
-- `notebook-sensitivity-grid.py`：Fabric Notebook 用の感度グリッド計算コード
+- `notebook-sensitivity-grid.py`：Fabric Notebook 用の感度グリッド計算コード（132行生成）
+- `notebook-verification-suite.py`：検算テストスイート（主要8件）。FAIL時は結果保存後に例外で終了し、Pipelineを止める
 - `dax-measures.md`：セマンティックモデルの主要DAXメジャー定義
 
 ## 含まれないもの
@@ -23,6 +24,7 @@ Zenn記事「『2531年、全員佐藤』は再現できた。ただし伸び率
 3. パラメータテーブル（Ref_Parameters）に公表パラメータを登録する
 4. `dax-measures.md` のメジャーをセマンティックモデルに作成する
 5. Notebook で `notebook-sensitivity-grid.py` を実行し、感度グリッドを Delta テーブル `sensitivity_results` に保存する
+6. Notebook で `notebook-verification-suite.py` を実行し、検算8件が全件PASSすることを確認する（Data Pipeline で5→6を接続すると一括再実行でき、FAIL時はパイプラインが止まる）
 
 ## 計算の基本式
 - 占有率の外挿：`x(t) = x0 * POWER(g, t-2023)`
